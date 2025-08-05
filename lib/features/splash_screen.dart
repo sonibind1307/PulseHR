@@ -11,22 +11,20 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen> {
-
   @override
   void initState() {
     // TODO: implement initState
     super.initState();
 
-    Timer(Duration(seconds: 3), (){
-
+    Timer(Duration(seconds: 3), () {
       context.go('/login');
-
-
     });
   }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Center(child: Text("Splash screen")),);
+      body: Center(child: Text("Splash screen")),
+    );
   }
 }

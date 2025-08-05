@@ -34,6 +34,7 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
 
 dev_dependencies:
   flutter_test:
@@ -55,6 +56,8 @@ dev_dependencies:
   http: ^1.4.0
   get_it: ^8.1.0
   go_router: ^16.0.0 #navigation
+  build_runner: ^2.4.8
+  retrofit_generator: ^8.0.4
 
 
 # For information on the generic Dart part of this file, see the
